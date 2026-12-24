@@ -42,9 +42,9 @@ I turn regulated, integration-heavy problems into products teams can build: airl
 
 ## Toolbox
 
-**Product:** discovery, BRD / SRS / PRD, user stories, RICE, MoSCoW, BPMN, UML, UAT, Scrum
-**Data:** T-SQL, Power BI (DAX, Power Query), Python, Excel, data modeling
-**Design:** Figma, Miro, Visio, Visily
+- **Product:** discovery, BRD / SRS / PRD, user stories, RICE, MoSCoW, BPMN, UML, UAT, Scrum
+- **Data:** T-SQL, Power BI (DAX, Power Query), Python, Excel, data modeling
+- **Design:** Figma, Miro, Visio, Visily
 
 ## Background
 
