@@ -10,9 +10,9 @@ I turn regulated, integration-heavy problems into products teams can build: airl
 
 | If you want to see... | Open |
 |---|---|
+| How I handle compliance and edge cases | [currency-exchange-product-case](https://github.com/Elfarsy/currency-exchange-product-case) |
 | How I shape an AI product people can trust | [zakaadash-ai-bi-case-study](https://github.com/Elfarsy/zakaadash-ai-bi-case-study) |
 | How I specify APIs and structure a 516-item backlog | [ndc-airline-integration-case-study](https://github.com/Elfarsy/ndc-airline-integration-case-study) |
-| How I handle compliance and edge cases | [currency-exchange-product-case](https://github.com/Elfarsy/currency-exchange-product-case) |
 | How I think about everyday products | [product-teardowns](https://github.com/Elfarsy/product-teardowns) |
 | Templates you can copy today | [product-owner-toolkit](https://github.com/Elfarsy/product-owner-toolkit) |
 | Who I teach, and how | [data-analysis-teaching](https://github.com/Elfarsy/data-analysis-teaching) |
@@ -21,8 +21,8 @@ I turn regulated, integration-heavy problems into products teams can build: airl
 ## What I have worked on
 
 **Product Owner, Sheen for Information Technology** (Nov 2025 to present)
-- NDC portal middleware: supplier APIs connecting airline content, including Oman Air, FlyDubai, Air India, Ethiopian Airlines and EgyptAir.
 - El-Masreya currency exchange: AML and compliance controls, watchlist screening, transaction monitoring, regulatory reports, and branch synchronization.
+- NDC portal middleware: supplier APIs connecting airline content, including Oman Air, FlyDubai, Air India, Ethiopian Airlines and EgyptAir.
 
 **Product Owner, InnovaDigits** (Oct 2024 to Nov 2025)
 - [ZakaaDash](https://www.zakaadash.com/), an AI analytics platform: upload data, get preprocessing, model selection and visualizations. [Case study](https://github.com/Elfarsy/zakaadash-ai-bi-case-study).
